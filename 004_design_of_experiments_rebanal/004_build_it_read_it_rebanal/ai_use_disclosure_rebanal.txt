@@ -1,0 +1,11 @@
+AI AND SOFTWARE USE DISCLOSURE
+
+CHEM 13 – Organic Chemistry (Lecture)
+Asynchronous Activity No. 4 – Build It, Read It
+Bernice Gwen P. Rebanal
+
+DOE Workbench was used to construct the experimental designs, enter the given data, calculate factorial effects, perform ANOVA, evaluate model diagnostics, generate graphs, and export the project files and reports.
+
+ChatGPT was used as a learning and writing support tool throughout the activity. It provided step-by-step guidance in using DOE Workbench, checking manual calculations, understanding statistical concepts and reviewing software outputs.
+
+I acknowledge the use of these tools and understand that I remain responsible for writing and reviewing the accuracy of the calculations, results, interpretations, and conclusions presented in my submission.
